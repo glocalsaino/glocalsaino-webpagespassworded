@@ -3,7 +3,7 @@
  * Plugin Name:       GlocalSaino WebPagesPassworded
  * Plugin URI:        https://glocalsaino.com/webpagespassworded/
  * Description:       Single access page for groups of password-protected child pages. Place [glocalsaino_wppw] on a parent page and visitors are redirected to the matching child page after entering the correct password.
- * Version:           4.5.0
+ * Version:           4.5.1
  * Requires at least: 5.0
  * Requires PHP:      7.4
  * Author:            Glocal Saino
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'GLOCALSAINO_WPPW_VERSION',        '4.5.0' );
+define( 'GLOCALSAINO_WPPW_VERSION',        '4.5.1' );
 define( 'GLOCALSAINO_WPPW_DIR',     plugin_dir_path( __FILE__ ) );
 define( 'GLOCALSAINO_WPPW_URL',     plugin_dir_url( __FILE__ ) );
 define( 'GLOCALSAINO_WPPW_COOKIE_SECONDS', 864000 );

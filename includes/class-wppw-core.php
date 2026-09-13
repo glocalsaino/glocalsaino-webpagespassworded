@@ -124,7 +124,15 @@ class GlocalSaino_Wppw_Core {
 				'domain'   => COOKIE_DOMAIN,
 				'secure'   => $secure,
 				'httponly' => true,
-				'samesite' => 'Strict',
+				// 'Strict' rompe los magic links: un enlace abierto desde el
+				// correo es, para el navegador, una navegación de origen
+				// cruzado, y una cookie 'Strict' no se conserva en ese caso —
+				// confirmado en Firefox, pero es un fallo real
+				// independientemente del navegador. 'Lax' sigue bloqueando
+				// la cookie en peticiones de terceros (iframes, fetch, etc.)
+				// y es la recomendación estándar para cookies de sesión que
+				// deben sobrevivir a una navegación entrante desde fuera.
+				'samesite' => 'Lax',
 			)
 		);
 

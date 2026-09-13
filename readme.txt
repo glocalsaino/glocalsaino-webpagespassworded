@@ -3,7 +3,7 @@ Contributors: glocalsaino, rafammoo
 Tags: password, protected pages, child pages, access control, shortcode
 Requires at least: 5.0
 Tested up to: 7.1
-Stable tag: 4.5.0
+Stable tag: 4.5.1
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -122,6 +122,9 @@ GlocalSaino WebPagesPassworded does not collect, store, or transmit any personal
 Fix: global variable names now carry the glocalsaino_wppw_ prefix (PHPCS PrefixAllGlobals compliance).
 
 == Changelog ==
+
+= 4.5.1 =
+* Fixed: the access cookie set after entering a password (or opening a Magic Link from the WPPW Magic Links add-on) used a `SameSite=Strict` policy, which browsers can refuse to keep when the visit originates outside the site — e.g. a Magic Link opened directly from an email client. Confirmed as a real failure in Firefox. Changed to `SameSite=Lax`, which still blocks the cookie for third-party/embedded requests but correctly survives a normal top-level navigation from an external link.
 
 = 4.5.0 =
 * Architecture: removed the Freemius SDK entirely. The plugin never had premium code of its own; the SDK served no purpose beyond unnecessary overhead. No functional change for site owners — the plugin works exactly as before. The WPPW Magic Links add-on is now registered as an independent Freemius product and no longer requires the parent plugin to carry the SDK.
