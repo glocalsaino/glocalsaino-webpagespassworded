@@ -4,3 +4,5 @@
 .git            export-ignore
 .wordpress-org  export-ignore
 .DS_Store       export-ignore
+CLAUDE.md export-ignore
+.vscode export-ignore
