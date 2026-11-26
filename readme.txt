@@ -2,7 +2,7 @@
 Contributors: glocalsaino, rafammoo
 Tags: password, protected pages, child pages, access control, shortcode
 Requires at least: 5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 4.5.1
 Requires PHP: 7.4
 License: GPLv2 or later
