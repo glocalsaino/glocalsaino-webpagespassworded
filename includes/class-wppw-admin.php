@@ -380,6 +380,29 @@ class GlocalSaino_Wppw_Admin {
 				GLOCALSAINO_WPPW_URL . 'assets/img/icon-glocalsaino-layer-map-viewer.png'
 			);
 			?>
+
+			<h2 style="margin-top:32px;"><?php esc_html_e( 'Automate access to your pages', 'glocalsaino-webpagespassworded' ); ?></h2>
+			<p style="max-width:760px;font-size:14px;">
+				<?php esc_html_e( 'GlocalSaino Automations Based on Triggers is free; its add-on Automations Bridge connects your protected pages with your automations.', 'glocalsaino-webpagespassworded' ); ?>
+			</p>
+
+			<?php
+			$this->render_extension_card(
+				__( 'GlocalSaino Automations Based on Triggers', 'glocalsaino-webpagespassworded' ),
+				__( 'Automate your website without code: when a visitor signs up, sends a form or clicks a link, send emails, call webhooks, store the data in tables or redirect them.', 'glocalsaino-webpagespassworded' ),
+				defined( 'GSAAT_VERSION' ),
+				'https://glocalsaino.com/automationsbasedontriggers/',
+				GLOCALSAINO_WPPW_URL . 'assets/img/icon-automations-based-on-triggers.png'
+			);
+
+			$this->render_extension_card(
+				__( 'GlocalSaino Automations Bridge', 'glocalsaino-webpagespassworded' ),
+				__( 'Create a Magic Link to a protected page automatically when someone signs up or sends a form, with its own expiry and number of uses, and send it by email or webhook. Requires WPPW Magic Links.', 'glocalsaino-webpagespassworded' ),
+				defined( 'GSAATB_VERSION' ),
+				'https://glocalsaino.com/automationsbridge/',
+				GLOCALSAINO_WPPW_URL . 'assets/img/icon-automations-bridge.png'
+			);
+			?>
 		</div>
 		<?php
 	}
